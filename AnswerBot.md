@@ -1,4 +1,4 @@
-Members: 
+Members:\n 
 Dan Åkerlund, project manager
 Juho Kananen, programmer
 Kai Wang, senior programmer
